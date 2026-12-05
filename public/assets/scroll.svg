@@ -1,4 +1,6 @@
-<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M10 17.5V2.5" stroke="#1A1A1A"/>
-<path d="M15 12.5009L10 17.5009L5 12.5009" stroke="#1A1A1A"/>
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Arrows, Diagrams/Arrow, Download, Save, Upload">
+<path id="Path" d="M10 17.5V2.5" stroke="#1A1A1A"/>
+<path id="Path_2" d="M15 12.5008L10 17.5008L5 12.5008" stroke="#1A1A1A"/>
+</g>
 </svg>

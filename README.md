@@ -1,18 +1,20 @@
-# quiet-maple-orbit
+# Portfolio — AtlasLabs
 
-Portfolio home page implementation for the Vercel project `quiet-maple-orbit`.
-
-## Run locally
+Implementation of the Figma screen “01 - home”.
 
 ```sh
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+```sh
+npm run build
+npm start
+```
 
-The page follows the supplied Figma home frame and uses the portfolio introduction already present on szpak.io. Figma supplied the exact logo and icon assets, saved in `public/assets`. The frame's hero region was empty, so the intro content is carried over from the current portfolio reference.
+The hero is empty, as in Figma. Controls have no assigned actions in this screen. Aeonik Pro font files are not included; system fonts are used as a fallback.
 
-## Deploy
+## References for possible future animation work
 
-Import this directory as the project root for `quiet-maple-orbit` in Vercel. The project is currently an empty Vercel project without a connected Git repository or deployment.
+- [Shadcnblocks Coverflow](https://www.shadcnblocks.com/blocks/coverflow): reference collection of 3D carousels and coverflow animations, including rings, arcs, helixes, and scroll- or drag-driven variants. Built with React, Tailwind CSS, and Motion; compatible with Next.js.
+- Saved at the user's request on 2026-11-03 for possible later use. No variant has been selected or approved for implementation. Do not add animations or hover effects unless explicitly requested.
