@@ -26,7 +26,7 @@ export default function Home() {
         </div>
         <div className="location">
           <Image src="/assets/globe.svg" width={20} height={20} alt="" />
-          <span>{"[   52°24′30″N — 16°56′03″E   ]"}</span>
+          <span>{"[   52°24’30″N — 16°56’03″E   ]"}</span>
         </div>
       </footer>
     </main>
